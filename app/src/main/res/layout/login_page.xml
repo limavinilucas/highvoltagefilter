@@ -33,11 +33,12 @@
 
 
     <EditText
+        android:id="@+id/userInsert"
         android:layout_width="327dp"
         android:layout_height="52dp"
 
         android:background="@drawable/input_texts"
-        android:hint="Email"
+        android:hint="User"
         android:paddingLeft="10dp"
         android:textColorHint="#99FFFFFF"
         android:textColor="@color/white"
@@ -49,6 +50,8 @@
         app:layout_constraintVertical_bias="0.384" />
 
     <EditText
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:id="@+id/passwordInsert"
         android:layout_width="327dp"
         android:layout_height="52dp"
 
@@ -66,21 +69,21 @@
 
     <Button
         android:id="@+id/sendDataButton"
-        android:layout_width="195dp"
-        android:layout_height="46dp"
+        android:layout_width="219dp"
+        android:layout_height="48dp"
 
         android:background="@drawable/send_data_button"
 
-        android:text="enviar"
-        android:textColor="@color/white"
+        android:fontFamily="sans-serif-black"
+        android:paddingRight="30dp"
         android:shadowColor="@color/black"
         android:shadowDx="-4"
         android:shadowDy="3"
         android:shadowRadius="0.5"
 
-        android:fontFamily="sans-serif-black"
+        android:text="enviar"
         android:textAlignment="textEnd"
-        android:paddingRight="30dp"
+        android:textColor="@color/white"
 
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
