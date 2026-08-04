@@ -41,6 +41,8 @@ class LoginKotlin : AppCompatActivity() {
                 Snackbar.make(findViewById(R.id.main), "Usuário ou senha inválidos", Snackbar.LENGTH_SHORT).show()
             } else {
                 Snackbar.make(findViewById(R.id.main), "Perfeito, bem vindo ${user}", Snackbar.LENGTH_SHORT).show()
+                val intent = Intent(this, DefaultAppPageEletrician::class.java)
+                startActivity(intent)
             }
 
 
