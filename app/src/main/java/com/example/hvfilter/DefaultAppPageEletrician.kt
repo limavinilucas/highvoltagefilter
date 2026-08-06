@@ -35,7 +35,6 @@ class DefaultAppPageEletrician : AppCompatActivity() {
     }
 
     override fun onCreateOptionsMenu(menu: Menu): Boolean {
-
         menuInflater.inflate(R.menu.default_menu, menu)
         return super.onCreateOptionsMenu(menu)
     }

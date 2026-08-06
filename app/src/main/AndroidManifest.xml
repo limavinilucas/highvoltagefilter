@@ -33,7 +33,9 @@
         <activity
             android:name=".DistanceCalculusPage"
             android:exported="false"
+            android:theme="@style/Theme.Hvfilter.Material"
             android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>

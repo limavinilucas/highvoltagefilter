@@ -1,4 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
+
     <!-- Tema base do app: SEM ActionBar -->
     <style name="Base.Theme.Hvfilter" parent="Theme.AppCompat.Light.NoActionBar">
     </style>
@@ -9,4 +10,20 @@
     <style name="Theme.Hvfilter.WithActionBar" parent="Theme.AppCompat.Light.DarkActionBar">
         <item name="colorPrimary">#E8F4F4F4</item>
     </style>
+
+    <style name="Theme.Hvfilter.Material" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#E8F4F4F4</item>
+    </style>
+
+    <style name="RoundedTextInputShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <style name="CircleImageStyle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+
 </resources>
